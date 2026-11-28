@@ -17,7 +17,10 @@ const messages = {
     copy: "あいことばをコピー",
     copied: "あいことばをコピーしました。",
     manual: "あいことばを選んでコピーしてね。",
-    instructions: "アプリを入れたあと、このリンクをもう一度開くか、アプリの「フレンドたいせん」であいことばを入れてね。",
+    "open-app": "アプリでひらく",
+    "open-alternative": "べつの方法でアプリをひらく",
+    "install-soon": "アプリの配信は じゅんびちゅうです。",
+    "instructions": "アプリがひらかないときは、あいことばをコピーして、アプリの「フレンドたいせん」に入れてね。",
     expiry: "あいことばのきげんは10分だよ。",
     "invalid-message": "招待のリンクが正しくないようです",
     "invalid-help": "招待してくれた人に、もう一度リンクを送ってもらってね。",
@@ -29,7 +32,10 @@ const messages = {
     copy: "Copy room code",
     copied: "Room code copied.",
     manual: "Select and copy the room code.",
-    instructions: "After installing the app, open this link again or enter the room code in “Friend Match” in the app.",
+    "open-app": "Open in the app",
+    "open-alternative": "Try another way to open the app",
+    "install-soon": "The app release is coming soon.",
+    "instructions": "If the app doesn't open, copy the room code and enter it in Friend Match in the app.",
     expiry: "The room code expires after 10 minutes.",
     "invalid-message": "This invitation link doesn’t look right",
     "invalid-help": "Ask your friend to send you the link again.",
@@ -41,7 +47,10 @@ const messages = {
     copy: "复制口令",
     copied: "已复制口令。",
     manual: "请选择并复制口令。",
-    instructions: "安装应用后，再打开一次此链接，或在应用的「好友对战」中输入口令。",
+    "open-app": "在应用中打开",
+    "open-alternative": "换一种方式打开应用",
+    "install-soon": "应用正在准备发布。",
+    "instructions": "如果应用没有打开，请复制口令，然后在应用的「好友对战」中输入。",
     expiry: "口令的有效期为 10 分钟。",
     "invalid-message": "这个邀请链接好像不正确",
     "invalid-help": "请让邀请你的好友再发一次链接。",
@@ -53,7 +62,10 @@ const messages = {
     copy: "複製通關碼",
     copied: "已複製通關碼。",
     manual: "請選取並複製通關碼。",
-    instructions: "安裝應用程式後，再開啟一次此連結，或在應用程式的「好友對戰」中輸入通關碼。",
+    "open-app": "在應用程式中開啟",
+    "open-alternative": "用另一種方式開啟應用程式",
+    "install-soon": "應用程式正在準備上架。",
+    "instructions": "如果應用程式沒有開啟，請複製通關碼，然後在程式的「好友對戰」中輸入。",
     expiry: "通關碼的有效期限為 10 分鐘。",
     "invalid-message": "這個邀請連結好像不正確",
     "invalid-help": "請對方再傳一次邀請連結。",
@@ -65,7 +77,10 @@ const messages = {
     copy: "방 코드 복사",
     copied: "방 코드를 복사했어요.",
     manual: "방 코드를 선택해서 복사해 주세요.",
-    instructions: "앱을 설치한 뒤 이 링크를 다시 열거나, 앱의 ‘친구 대전’에서 방 코드를 입력해 주세요.",
+    "open-app": "앱에서 열기",
+    "open-alternative": "다른 방법으로 앱 열기",
+    "install-soon": "앱 출시를 준비 중이에요.",
+    "instructions": "앱이 열리지 않으면 방 코드를 복사한 뒤 앱의 친구 대전에서 입력해 주세요.",
     expiry: "방 코드는 10분 뒤에 만료돼요.",
     "invalid-message": "초대 링크가 올바르지 않은 것 같아요",
     "invalid-help": "초대한 친구에게 링크를 다시 보내 달라고 해 주세요.",
@@ -77,7 +92,10 @@ const messages = {
     copy: "Copiar código",
     copied: "Código copiado.",
     manual: "Selecciona y copia el código.",
-    instructions: "Después de instalar la app, vuelve a abrir este enlace o introduce el código en «Partida con amigos» dentro de la app.",
+    "open-app": "Abrir en la app",
+    "open-alternative": "Probar otra forma de abrir la app",
+    "install-soon": "Estamos preparando el lanzamiento de la app.",
+    "instructions": "Si la app no se abre, copia el código e introdúcelo en «Partida con amigos» dentro de la app.",
     expiry: "El código caduca a los 10 minutos.",
     "invalid-message": "Parece que este enlace de invitación no es válido",
     "invalid-help": "Pídele a tu amigo que te vuelva a enviar el enlace.",
@@ -89,7 +107,10 @@ const messages = {
     copy: "Copier le code",
     copied: "Code copié.",
     manual: "Sélectionne et copie le code.",
-    instructions: "Après avoir installé l’application, ouvre de nouveau ce lien ou saisis le code dans « Duel entre amis » dans l’application.",
+    "open-app": "Ouvrir dans l’application",
+    "open-alternative": "Essayer une autre façon d’ouvrir l’application",
+    "install-soon": "La sortie de l’application est en préparation.",
+    "instructions": "Si l’application ne s’ouvre pas, copie le code du salon et saisis-le dans « Duel entre amis ».",
     expiry: "Le code expire au bout de 10 minutes.",
     "invalid-message": "Ce lien d’invitation semble incorrect",
     "invalid-help": "Demande à ton ami de te renvoyer le lien.",
@@ -101,7 +122,10 @@ const messages = {
     copy: "Raumcode kopieren",
     copied: "Raumcode kopiert.",
     manual: "Markiere und kopiere den Raumcode.",
-    instructions: "Installiere die App und öffne den Link erneut oder gib den Raumcode in der App unter „Mit Freunden spielen“ ein.",
+    "open-app": "In der App öffnen",
+    "open-alternative": "App auf anderem Weg öffnen",
+    "install-soon": "Die App erscheint demnächst.",
+    "instructions": "Falls sich die App nicht öffnet, kopiere den Raumcode und gib ihn unter „Mit Freunden spielen“ ein.",
     expiry: "Der Raumcode läuft nach 10 Minuten ab.",
     "invalid-message": "Dieser Einladungslink scheint ungültig zu sein",
     "invalid-help": "Bitte die Person, die dich eingeladen hat, dir den Link erneut zu schicken.",
@@ -113,7 +137,10 @@ const messages = {
     copy: "Copiar código",
     copied: "Código copiado.",
     manual: "Selecione e copie o código.",
-    instructions: "Depois de instalar o app, abra este link de novo ou digite o código em “Partida com amigos” no app.",
+    "open-app": "Abrir no app",
+    "open-alternative": "Tentar abrir o app de outra forma",
+    "install-soon": "Estamos preparando o lançamento do app.",
+    "instructions": "Se o app não abrir, copie o código e digite em “Partida com amigos” no app.",
     expiry: "O código expira em 10 minutos.",
     "invalid-message": "Este link de convite parece inválido",
     "invalid-help": "Peça à pessoa que convidou você para enviar o link de novo.",
@@ -148,7 +175,7 @@ function showLanguage() {
   document.documentElement.lang = language;
   document.title = text.title + "｜" + text.app;
 
-  for (const id of ["title", "app", "code-label", "copy", "instructions", "expiry", "invalid-message", "invalid-help"]) {
+  for (const id of ["title", "app", "code-label", "copy", "open-app", "open-alternative", "install-soon", "instructions", "expiry", "invalid-message", "invalid-help"]) {
     document.getElementById(id).textContent = text[id];
   }
   for (const link of languageLinks) {
@@ -162,6 +189,11 @@ const codes = new URLSearchParams(location.search).getAll("code");
 const code = codes[0];
 if (codes.length === 1 && code.length === 8 && /^[A-HJ-NP-Z2-9]{8}$/.test(code)) {
   roomCode.value = code;
+  const inviteUrl = new URL("/join", location.origin);
+  inviteUrl.searchParams.set("code", code);
+  document.getElementById("open-app").href = inviteUrl.href;
+  document.getElementById("open-alternative").href = "palettestore://join/" + code;
+  document.getElementById("install-soon").hidden = Object.values(storeUrls).some(Boolean);
   document.getElementById("invite").hidden = false;
   copyButton.hidden = !canCopy;
 } else {
