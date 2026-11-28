@@ -147,6 +147,21 @@ a { color: var(--pink); }
   line-height: 1.5;
 }
 
+.invite-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.join .action.secondary {
+  border: 1px solid var(--border);
+  background: var(--paper);
+  color: var(--action);
+}
+
+.join .alternate-action { color: var(--action); }
+
 .join .feedback { min-height: 1.7em; margin: 4px 0 0; }
 .join .feedback,
 .join .expiry { color: var(--muted); }

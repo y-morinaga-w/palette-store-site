@@ -30,9 +30,14 @@
   <div class="card invite-card" id="invite" hidden>
     <label for="room-code" id="code-label"></label>
     <input id="room-code" class="room-code" type="text" readonly dir="ltr" spellcheck="false">
-    <button class="action" type="button" id="copy" hidden></button>
+    <div class="invite-actions">
+      <a class="action" id="open-app"></a>
+      <button class="action secondary" type="button" id="copy" hidden></button>
+    </div>
+    <p><a class="alternate-action" id="open-alternative"></a></p>
     <p class="feedback" id="feedback" role="status"></p>
     <p id="instructions"></p>
+    <p id="install-soon" hidden></p>
     <p class="expiry" id="expiry"></p>
   </div>
   <div class="card invite-card" id="invalid" hidden>

@@ -1,1 +1,16 @@
-{"applinks":{"details":[]}}
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "FPGWMNNQL5.com.ymorinaga.palettestore"
+        ],
+        "components": [
+          {
+            "/": "/join"
+          }
+        ]
+      }
+    ]
+  }
+}

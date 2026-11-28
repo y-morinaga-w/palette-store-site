@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ymorinaga.palettestore",
+      "sha256_cert_fingerprints": [
+        "D1:13:15:0D:F0:49:C2:7E:DA:03:E6:7B:2E:59:75:18:50:50:5E:17:38:5C:8A:EC:95:D3:70:89:39:D5:29:AC"
+      ]
+    }
+  }
+]
