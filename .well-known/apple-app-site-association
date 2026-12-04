@@ -3,7 +3,8 @@
     "details": [
       {
         "appIDs": [
-          "FPGWMNNQL5.com.ymorinaga.palettestore"
+          "FPGWMNNQL5.com.ymorinaga.palettestore",
+          "FPGWMNNQL5.com.croisstudio.palettestore"
         ],
         "components": [
           {
