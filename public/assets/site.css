@@ -293,7 +293,8 @@ button.pb__col { display: block; height: 100%; width: auto; }
 
 
 /* ---------- 最初の画面 ---------- */
-.hero { position: relative; overflow: hidden; }
+/* 最初の画面は、いつも 1 画面ぶんの高さを取る(シャッターが、画面の下まで とどくように) */
+.hero { position: relative; overflow: hidden; min-height: 100vh; min-height: 100svh; }
 .hero__in { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); align-items: center; gap: clamp(24px, 4vw, 72px); min-height: 100vh; min-height: 100svh; padding: calc(var(--fh) + 36px) var(--g) 40px; max-width: 1500px; margin: 0 auto; }
 .hero__copy { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; }
 .hero__copy .psdots { font-size: clamp(14px, 1.5vw, 22px); margin-left: .5em; }

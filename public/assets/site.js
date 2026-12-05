@@ -100,7 +100,8 @@
       // 見本: 押すまでは、ひとりでに動く。「やってみる」を押すと、自分で遊べる
       this.attract = true; host.classList.add('is-attract');
       this.againEl.textContent = L.tryit; this.say(T.tryit);
-      this.runP = this.run(this.o.attract);
+      // 見本は、少し待ってから動かし始める(シャッターが上がってから)。待っている間に「やってみる」を押されたら、見本は始めない
+      var me = this; this.runP = wait(this.o.delay || 0).then(function () { if (me.attract) return me.run(me.o.attract); });
     } else if (this.play) this.start(); else if (this.o.auto) this.run(this.o.auto);
   }
   var P = Board.prototype;
@@ -339,13 +340,12 @@
   // 小さなパレット: はじめは見本(ひとりでに動く)。「やってみる」を押すと、自分で遊べる。
   // 台本: ['o', 色] ちゅうもん / ['d', 列, 色] おとす / ['s'] お渡し / ['w', ミリ秒] 待つ。色の番号は 0 あか・1 あお・2 き・3 むらさき・4 だいだい・5 みどり・6 あかむらさき・11 きみどり
   var host = PS.$('#play');
-  if (host) setTimeout(function () {
-    new PS.Board(host, { cols: 4, rows: 4, play: true, orders: 2, attract: [
+  // パレットは、すぐに作る(あとから作ると、ページの高さが変わって、下の節が動いてしまう)。見本が動き出すのは、シャッターが上がってから
+  if (host) new PS.Board(host, { cols: 4, rows: 4, play: true, orders: 2, delay: 1500, attract: [
       ['w', 400], ['o', 3], ['d', 1, 0], ['d', 1, 1], ['w', 300], ['s'],
       ['o', 5], ['o', 4], ['d', 0, 2], ['d', 0, 1], ['d', 3, 0], ['d', 3, 2], ['w', 300], ['s'], ['s'], ['w', 700],
       ['o', 6], ['o', 11], ['d', 2, 0], ['d', 2, 1], ['d', 2, 0], ['d', 1, 2], ['d', 1, 1], ['d', 1, 2], ['w', 300], ['s'], ['s'], ['w', 800]
-    ] });
-  }, PS.reduce ? 0 : 1500);   // シャッターが上がってから始める
+  ] });
   PS.watch();
   requestAnimationFrame(function () { requestAnimationFrame(PS.ready); });
 })();
