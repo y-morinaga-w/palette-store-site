@@ -34,11 +34,14 @@
 ## 公開のされ方
 
 - `main` に入ると、Cloudflare が `public/` の中身をそのまま公開する。
+- 公開する住所は、独自ドメイン(`palettestore.crois-studio.com`)だけ。`workers.dev` の住所と、プレビュー用の住所は使わない(`wrangler.jsonc` で切ってある)。
+- `/` を開くと、日本語のトップ(`/ja/`)へ送る(`public/_redirects`)。見る人のブラウザーの言語では振り分けない。英語のトップ(`/en/`)へは、ページの右上の言語の切り替えから。
 - 末尾の `/` の有無や `index.html` の付いた住所は、Cloudflare が正しい住所へ送る。見つからない住所には `public/404.html` が返る(`wrangler.jsonc` の `not_found_handling`)。
 
 ## 決まり
 
 - 外への通信をしない(書体・絵・スクリプトは、すべてこの中に置く)。
 - アクセス解析・広告・Cookie・外部の埋め込みを入れない。
+- `workers.dev` の住所と、プレビュー用の住所は使わない(`wrangler.jsonc` の `workers_dev`・`preview_urls` を `false` のままにする)。
 - Cloudflare が計測のスクリプトをページに差し込まないように、`public/_headers` で、ページ(HTML)の応答の `Cache-Control` に `no-transform` を付けてある。CSS と JS の 3 つのファイル(`/assets/site.css`・`/assets/site.js`・`/join/invite.js`)だけは除く(`no-transform` を付けると、圧縮もされなくなるため)。CSS・JS のファイルを足したら、`_headers` にも同じ決まりを 1 つ足す。
 - `public/.well-known/` の 2 つのファイルと `public/join/invite.js` は、アプリが使っている。住所も中身も、アプリの側と合わせて変える。
