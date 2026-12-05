@@ -1,0 +1,25 @@
+# 転送の決まり(Cloudflare が読む。ページとしては公開されない)。
+
+# トップ: 日本語のトップへ送る
+/ /ja/ 302
+/index.html /ja/ 302
+
+# 前の住所のプライバシーポリシー(9 言語。「.html」あり・なし)を、今の住所へ送る
+/privacy.html /ja/privacy/ 301
+/privacy /ja/privacy/ 301
+/privacy.en.html /en/privacy/ 301
+/privacy.en /en/privacy/ 301
+/privacy.zh-Hans.html /zh-Hans/privacy/ 301
+/privacy.zh-Hans /zh-Hans/privacy/ 301
+/privacy.zh-Hant.html /zh-Hant/privacy/ 301
+/privacy.zh-Hant /zh-Hant/privacy/ 301
+/privacy.ko.html /ko/privacy/ 301
+/privacy.ko /ko/privacy/ 301
+/privacy.es.html /es/privacy/ 301
+/privacy.es /es/privacy/ 301
+/privacy.fr.html /fr/privacy/ 301
+/privacy.fr /fr/privacy/ 301
+/privacy.de.html /de/privacy/ 301
+/privacy.de /de/privacy/ 301
+/privacy.pt-BR.html /pt-BR/privacy/ 301
+/privacy.pt-BR /pt-BR/privacy/ 301

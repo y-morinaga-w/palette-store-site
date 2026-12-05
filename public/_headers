@@ -1,0 +1,27 @@
+# 応答に付けるヘッダーの決まり(Cloudflare が読む。ページとしては公開されない)。
+
+# Cloudflare が、ページ(HTML)の中身に物を差し込まないようにする(計測のスクリプトなど)。
+# no-transform が付いた応答は、Cloudflare が書き換えない。ほかの 3 つは、もともと付く値と同じ(キャッシュのされ方は変わらない)。
+# HTML は、見つからない住所(404.html)も含めて、どの住所からも返るので、全部の住所に当てる。
+/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+# アプリとのひも付けのファイル(iPhone 用)。拡張子が無いので、型をここで付ける。
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+
+# CSS と JS のファイルだけは除く。no-transform を付けると、Cloudflare が圧縮(Brotli・Gzip)もしなくなるため。
+# 上の決まりの値を外して、もとの値を付け直す(広い決まりの後ろに書くこと)。
+# ファイルを名指しにしてあるのは、「無い住所」で返る 404 のページにも no-transform を付けるため。
+# 書体(woff2)と絵(webp・png・jpg)は、もともと圧縮済みなので、no-transform が付いても損が無い。
+/assets/site.css
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/site.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/join/invite.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate

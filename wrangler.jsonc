@@ -1,0 +1,10 @@
+// Cloudflare Workers(静的アセット)の設定。public/ の中身を、そのまま公開する。
+{
+	"name": "palette-store-site",
+	"compatibility_date": "2026-12-04",
+	"assets": {
+		"directory": "./public",
+		// 見つからない住所には、public/404.html を「404」で返す
+		"not_found_handling": "404-page"
+	}
+}
