@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>フレンドたいせんの招待｜ぱれっとすとあ</title>
+<link rel="canonical" href="https://palettestore.crois-studio.com/join">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#784f48">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/join/invite.js"></script>
+</head>
+<body class="join">
+<!-- 上の看板。ロゴを押すと、トップへもどる。ロゴの字は、ページの言語に合わせて出し分ける -->
+<header class="bar"><a href="/" aria-label="ぱれっとすとあ"><span data-l="ja"><span class="pslogo" aria-hidden="true"><i>ぱ</i><i>れ</i><i>っ</i><i>と</i><i>す</i><i>と</i><i>あ</i></span></span><span data-l="en" lang="en"><span class="pslogo" aria-hidden="true"><i>P</i><i>a</i><i>l</i><i>e</i><i>t</i><i>t</i><i>e</i></span><span class="pslogo pslogo--b" aria-hidden="true"><i>S</i><i>t</i><i>o</i><i>r</i><i>e</i></span></span></a></header>
+<main>
+  <nav class="langnav" id="languages" hidden>
+    <a href="#ja" lang="ja">日本語</a> ·
+    <a href="#en" lang="en">English</a> ·
+    <a href="#zh-Hans" lang="zh-Hans">简体中文</a> ·
+    <a href="#zh-Hant" lang="zh-Hant">繁體中文</a> ·
+    <a href="#ko" lang="ko">한국어</a> ·
+    <a href="#es" lang="es">Español</a> ·
+    <a href="#fr" lang="fr">Français</a> ·
+    <a href="#de" lang="de">Deutsch</a> ·
+    <a href="#pt-BR" lang="pt-BR">Português</a>
+  </nav>
+  <header>
+    <h1 id="title">フレンドたいせんの招待</h1>
+    <p class="lead" id="app">ぱれっとすとあ</p>
+  </header>
+  <div class="card invite-card" id="invite" hidden>
+    <label for="room-code" id="code-label"></label>
+    <input id="room-code" class="room-code" type="text" readonly dir="ltr" spellcheck="false">
+    <div class="invite-actions">
+      <a class="action" id="open-app"></a>
+      <button class="action secondary" type="button" id="copy" hidden></button>
+    </div>
+    <p><a class="alternate-action" id="open-alternative"></a></p>
+    <p class="feedback" id="feedback" role="status"></p>
+    <p id="instructions"></p>
+    <p id="install-soon" hidden></p>
+    <p class="expiry" id="expiry"></p>
+  </div>
+  <div class="card invite-card" id="invalid" hidden>
+    <p id="invalid-message"></p>
+    <p id="invalid-help"></p>
+  </div>
+  <div class="stores" id="stores" hidden>
+    <a class="action" id="app-store" rel="noreferrer" hidden>App Store</a>
+    <a class="action" id="google-play" rel="noreferrer" hidden>Google Play</a>
+  </div>
+  <noscript><p>あいことばを表示するには、JavaScript をオンにしてね。</p></noscript>
+</main>
+<!-- 足もとの帯(Crois Studio の作品のサイトで、同じ形)。ことば は、ページの言語に合わせて出し分ける -->
+<footer class="fam">
+  <p class="fam__mark"><span class="fam__chips" aria-hidden="true"><i></i><i></i><i></i></span><span data-l="ja"><span class="fam__name" lang="en">Crois Studio</span> の作品です</span><span data-l="en" lang="en">A <span class="fam__name">Crois Studio</span> work</span></p>
+  <a class="fam__link" href="https://crois-studio.com/" lang="en"><span>crois-studio.com</span><b aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><path d="M2.6 9.4 9.2 2.8M4.2 2.6h5.2v5.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
+  <p class="fam__c" lang="en">© 2026 Crois Studio</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+// Cloudflare Workers(静的アセット)の設定。public/ の中身を、そのまま公開する。
+{
+	"name": "palette-store-site",
+	"compatibility_date": "2026-12-04",
+	// workers.dev の住所と、プレビュー用の住所は使わない(このサイトは、独自ドメインだけで公開する)。
+	// 管理画面で切っても、ここに書いていないと、次の公開でまた有効になるので、ここで切っておく。
+	"workers_dev": false,
+	"preview_urls": false,
+	"assets": {
+		"directory": "./public",
+		// 見つからない住所には、public/404.html を「404」で返す
+		"not_found_handling": "404-page"
+	}
+}

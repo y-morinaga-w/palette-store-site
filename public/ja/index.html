@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ぱれっとすとあ — 絵の具をまぜて色をつくる、いろあそびパズル</title>
+<!-- 公開したら: ページの説明(下の 2 か所)の「で近日公開」を直す・ぶら下がった札(p.sign)を消す・「おしらせ」の「配信」の行を直す -->
+<meta name="description" content="ぱれっとすとあ は、絵の具をまぜて色をつくり、ちゅうもんの色をお渡しする、いろあそびパズル。iPhone・Android で近日公開。">
+<meta name="theme-color" content="#784f48">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://palettestore.crois-studio.com/ja/">
+<link rel="alternate" hreflang="ja" href="https://palettestore.crois-studio.com/ja/">
+<link rel="alternate" hreflang="en" href="https://palettestore.crois-studio.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://palettestore.crois-studio.com/ja/">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ぱれっとすとあ">
+<meta property="og:title" content="ぱれっとすとあ — 絵の具をまぜて色をつくる、いろあそびパズル">
+<meta property="og:description" content="ぱれっとすとあ は、絵の具をまぜて色をつくり、ちゅうもんの色をお渡しする、いろあそびパズル。iPhone・Android で近日公開。">
+<meta property="og:url" content="https://palettestore.crois-studio.com/ja/">
+<meta property="og:image" content="https://palettestore.crois-studio.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ぱれっとすとあ のロゴと、遊んでいる画面。あか・あお・き の 3 つの絵の具。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<script>
+/* JS が動くときだけ、出る前の姿(シャッターが閉まっている)を使う。4 秒たっても本体が動かなければ、開いた姿に戻す */
+document.documentElement.className = 'js';
+setTimeout(function () { if (!window.__psReady) document.documentElement.className = ''; }, 4000);
+</script>
+</head>
+<body class="home">
+<a class="skip" href="#howto">本文へ進む</a>
+
+<!-- お店の看板。屋号のしるし(ぱれっとすとあ × Crois Studio)と、言語の切り替え -->
+<header class="fascia">
+  <p class="top__x"><span>ぱれっとすとあ</span><i class="xb" aria-hidden="true"></i><span class="sr">と</span><a class="en" href="https://crois-studio.com/" lang="en">Crois Studio</a></p>
+  <p class="lang" role="group" aria-label="言語"><span aria-current="true" lang="ja"><span class="sr">日本語</span><span aria-hidden="true">JA</span></span><span aria-hidden="true">/</span><a href="../en/" lang="en" hreflang="en"><span class="sr">English</span><span aria-hidden="true">EN</span></a></p>
+</header>
+
+<main id="top">
+  <!-- 最初の画面: シャッターが上がって、開店する -->
+  <section class="hero">
+    <!-- ぶら下がった札「近日公開」。公開したら、この 1 行を消す -->
+    <p class="sign"><span class="sign__in"><span class="sign__jp">近日公開</span><span class="sign__en en" lang="en" aria-hidden="true">Coming soon</span></span></p>
+
+    <div class="hero__in">
+      <div class="hero__copy">
+        <p class="psdots" aria-hidden="true" data-in style="--d:0"><i></i><i></i><i></i><i></i><i></i></p>
+        <h1 class="hero__logo" data-in style="--d:1"><span class="pslogo" aria-label="ぱれっとすとあ"><i aria-hidden="true">ぱ</i><i aria-hidden="true">れ</i><i aria-hidden="true">っ</i><i aria-hidden="true">と</i><i aria-hidden="true">す</i><i aria-hidden="true">と</i><i aria-hidden="true">あ</i></span></h1>
+        <p class="hero__tag" data-in style="--d:3">絵の具をまぜて色をつくる、<wbr><span class="nb">いろあそびパズル。</span></p>
+        <p class="hero__pills" data-in style="--d:5"><span class="pill">iPhone・Android</span></p>
+      </div>
+
+      <div class="counter" data-in style="--d:4">
+        <span class="counter__slab" aria-hidden="true"></span>
+        <div class="counter__card">
+          <h2 class="sr">まぜて、お渡しする 小さな遊び</h2>
+          <!-- 小さなパレット(assets/site.js が作る)。JS が動かないときは、下の絵がそのまま見える -->
+          <div class="pb" id="play">
+            <div class="nojs">
+              <p class="nojs__eq"><i class="pc" data-c="0"><span style="font-size:.27em">あか</span></i><b>＋</b><i class="pc" data-c="1"><span style="font-size:.27em">あお</span></i><b>＝</b><i class="pc is-ok" data-c="3"><span>むらさき</span></i></p>
+              <p>同じ列で色がかさなると、混ざって新しい色になる。<span class="nb">あか＋あお＝むらさき！</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shutter" aria-hidden="true"><span class="shutter__slats"></span><span class="shutter__bar"><i></i></span></div>
+  </section>
+
+  <!-- あそびかた -->
+  <section class="how" id="howto" aria-labelledby="how-h">
+    <header class="sec-head" data-rv>
+      <h2 id="how-h">あそびかた</h2>
+      <p class="en" lang="en" aria-hidden="true">How to play</p>
+    </header>
+    <p class="lead" data-rv>ここは、小さな絵の具屋さん。<wbr>ちゅうもんの色を <span class="nb">その場でまぜて、</span><wbr>お渡ししよう。<wbr><span class="nb">ゆっくりで だいじょうぶ！</span></p>
+
+    <ol class="steps">
+      <li class="step step--a" data-rv>
+        <div class="step__art" aria-hidden="true">
+          <span class="art-tube"><svg viewBox="0 0 46 96" focusable="false"><rect x="6" y="1" width="34" height="10" rx="3" fill="#bdb9c9" stroke="#8d889b" stroke-width="1.5"/><path d="M9 11h28l1.5 46-10 17h-11l-10-17z" fill="#f3f1f8" stroke="#8d889b" stroke-width="1.5" stroke-linejoin="round"/><path fill="#e24b4a" d="M8.3 38h29.4l.6 17H7.7z"/><rect x="13.5" y="16" width="4" height="17" rx="2" fill="#fff" opacity=".8"/><rect fill="#e24b4a" x="16.5" y="73" width="13" height="11" rx="3.5" stroke="#8d889b" stroke-width="1.2"/><rect x="19.5" y="84" width="7" height="9" rx="1.5" fill="#bdb9c9" stroke="#8d889b" stroke-width="1.2"/></svg></span>
+          <span class="art-wells"><i></i><i class="on"><b class="pc" data-c="0"><span style="font-size:.27em">あか</span></b></i><i></i></span>
+          <span class="art-arrow art-arrow--l">‹</span><span class="art-arrow art-arrow--r">›</span>
+        </div>
+        <p class="step__no en" lang="en" aria-hidden="true">01</p>
+        <h3>うごかして、ぽとり</h3>
+        <p>絵の具チューブを左右にずらして、はなすと絵の具がぽとり。同じ列に積まれていくよ。</p>
+      </li>
+      <li class="step step--b" data-rv style="--d:1">
+        <div class="step__art" aria-hidden="true">
+          <span class="art-well"><b class="pc" data-c="0"><span style="font-size:.27em">あか</span></b><b class="pc" data-c="1"><span style="font-size:.27em">あお</span></b></span>
+          <span class="art-gt">›</span>
+          <span class="art-well"><b class="pc" data-c="3"><span>むらさき</span></b></span>
+        </div>
+        <p class="step__no en" lang="en" aria-hidden="true">02</p>
+        <h3>かさねて まぜる</h3>
+        <p>同じ列で色がかさなると、混ざって新しい色になる。<span class="nb">あか＋あお＝むらさき！</span></p>
+      </li>
+      <li class="step step--c" data-rv style="--d:2">
+        <div class="step__art" aria-hidden="true">
+          <span class="ord"><b class="pc" data-c="5"></b><b>みどり</b><small>+200</small></span>
+          <span class="art-well"><b class="pc is-ok" data-c="5"><span style="font-size:.23em">みどり</span></b></span>
+          <span class="art-tap"></span>
+        </div>
+        <p class="step__no en" lang="en" aria-hidden="true">03</p>
+        <h3>タップでお渡し</h3>
+        <p>ちゅうもんに合う色をタップしてお渡ししよう。<span class="nb">みどりのふちが目印！</span></p>
+      </li>
+    </ol>
+
+    <ul class="tips">
+      <li data-rv><p class="tips__art" aria-hidden="true"><i class="pc" data-c="12"><span style="font-size:.23em">にごり</span></i><b>＋</b><i class="pc" data-c="12"><span style="font-size:.23em">にごり</span></i><b>＝</b><i class="pc" data-c="13"><span style="font-size:.27em">くろ</span></i></p><h3>にごり と くろ</h3><p>あわない色をまぜると<span class="nb">「にごり」に。</span><span class="nb">でも にごり＋にごり＝くろ！</span></p></li>
+      <li data-rv style="--d:1"><p class="tips__art" aria-hidden="true"><span class="ord ord--rush"><em>⚡ おいそぎ</em><b class="pc" data-c="14"></b><b>えんじ</b><small>+1600!</small></span></p><h3>おいそぎ</h3><p>いなずまマークの付いたちゅうもんは「おいそぎ」。期限内にお渡しすると得点が倍に。</p></li>
+      <li data-rv style="--d:2"><p class="tips__art" aria-hidden="true"><span class="chainw">3 れんさ！</span></p><h3>れんさ</h3><p>続けてお渡しすると れんさでボーナス！</p></li>
+    </ul>
+  </section>
+
+  <!-- 4つのモード -->
+  <section class="modes" id="modes" aria-labelledby="modes-h">
+    <header class="sec-head" data-rv>
+      <h2 id="modes-h">4つの モード</h2>
+      <p class="en" lang="en" aria-hidden="true">Modes</p>
+    </header>
+    <div class="tiles">
+      <article class="tile tile--classic" data-rv>
+        <span class="tile__slab" aria-hidden="true"></span>
+        <div class="tile__card">
+          <div class="tile__art" aria-hidden="true"><span class="phone"><img src="../assets/img/shot-classic.webp" width="480" height="1077" alt="" loading="lazy"></span></div>
+          <div class="tile__text"><p class="tile__no en" lang="en" aria-hidden="true">01</p><h3>クラシック</h3><p class="tile__desc">じっくり高得点をねらう</p><p class="tile__more">時間制限なしで高得点をねらおう。</p></div>
+        </div>
+      </article>
+      <article class="tile tile--sprint" data-rv style="--d:1">
+        <span class="tile__slab" aria-hidden="true"></span>
+        <div class="tile__card">
+          <div class="tile__art" aria-hidden="true"><span class="phone"><img src="../assets/img/shot-sprint.webp" width="480" height="1077" alt="" loading="lazy"></span></div>
+          <div class="tile__text"><p class="tile__no en" lang="en" aria-hidden="true">02</p><h3>スプリント</h3><p class="tile__desc">3分の時間勝負！</p><p class="tile__more">お渡しすると時間がのびるよ。</p></div>
+        </div>
+      </article>
+      <article class="tile tile--daily" data-rv>
+        <span class="tile__slab" aria-hidden="true"></span>
+        <div class="tile__card">
+          <div class="tile__art tile__art--card" aria-hidden="true"><img src="../assets/img/shot-daily.webp" width="600" height="524" alt="" loading="lazy"></div>
+          <div class="tile__text"><p class="tile__no en" lang="en" aria-hidden="true">03</p><h3>ひがわり <span class="nb">ちゅうもん</span></h3><p class="tile__desc">せかいで おなじ おだい</p><p class="tile__more">1にち 1かいの スプリント</p></div>
+        </div>
+      </article>
+      <article class="tile tile--friend" data-rv style="--d:1">
+        <span class="tile__slab" aria-hidden="true"></span>
+        <div class="tile__card">
+          <div class="tile__art" aria-hidden="true"><span class="phone"><img src="../assets/img/shot-versus.webp" width="480" height="1077" alt="" loading="lazy"></span></div>
+          <div class="tile__text"><p class="tile__no en" lang="en" aria-hidden="true">04</p><h3>フレンド<wbr>たいせん</h3><p class="tile__desc">あいことばで スコア勝負</p><p class="tile__more">ぱれっとすとあで たいせんしよう！</p></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- おしらせ(配信・対応・ことば・お問い合わせ) -->
+  <section class="info" id="info" aria-labelledby="info-h">
+    <header class="sec-head" data-rv>
+      <h2 id="info-h">おしらせ</h2>
+      <p class="en" lang="en" aria-hidden="true">Info</p>
+    </header>
+    <dl class="facts">
+      <div class="facts__row facts__row--y" data-rv>
+        <dt>配信</dt>
+        <dd><span class="soon">近日公開</span><span class="facts__lead">アプリの配信は じゅんびちゅうです。</span></dd>
+      </div>
+      <div class="facts__row facts__row--b" data-rv style="--d:1">
+        <dt>対応</dt>
+        <dd>iPhone・Android</dd>
+      </div>
+      <div class="facts__row facts__row--g" data-rv style="--d:2">
+        <dt>ことば</dt>
+        <dd><span class="facts__lead">9つの ことばで あそべるよ。</span><ul class="langs"><li lang="ja">日本語</li><li lang="en">English</li><li lang="zh-Hans">简体中文</li><li lang="zh-Hant">繁體中文</li><li lang="ko">한국어</li><li lang="es">Español</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="pt-BR">Português</li></ul></dd>
+      </div>
+      <div class="facts__row facts__row--p" data-rv style="--d:3" id="contact">
+        <dt>お問い合わせ</dt>
+        <dd><span class="facts__lead">お問い合わせは、メールでお願いします。</span><a class="mail en" href="mailto:support@crois-studio.com">support@crois-studio.com</a></dd>
+      </div>
+    </dl>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__links"><a href="privacy/">プライバシーポリシー</a></p>
+  <p class="foot__top"><a href="#top">上へもどる<b aria-hidden="true">↑</b></a></p>
+</footer>
+<!-- 足もとの帯(Crois Studio の作品のサイトで、同じ形) -->
+<footer class="fam">
+  <p class="fam__mark"><span class="fam__chips" aria-hidden="true"><i></i><i></i><i></i></span><span><span class="fam__name" lang="en">Crois Studio</span> の作品です</span></p>
+  <a class="fam__link" href="https://crois-studio.com/" lang="en"><span>crois-studio.com</span><b aria-hidden="true"><svg viewBox="0 0 12 12" focusable="false"><path d="M2.6 9.4 9.2 2.8M4.2 2.6h5.2v5.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></b></a>
+  <p class="fam__c" lang="en">© 2026 Crois Studio</p>
+</footer>
+
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
