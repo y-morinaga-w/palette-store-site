@@ -281,7 +281,8 @@
     while (this.orders.filter(function (o) { return o.c !== 13; }).length < want) {
       var pool = this.done < 3 ? [3, 4, 5] : this.done < 6 ? [3, 4, 5, 6, 7, 8, 9, 10, 11] : [6, 7, 8, 9, 10, 11, 3, 4, 5, 6, 7, 8, 9, 10, 11];
       pool = pool.filter(function (c) { return !s.orders.some(function (o) { return o.c === c; }); });
-      var c = pool[Math.floor(Math.random() * pool.length)], rush = this.done >= 4 && Math.random() < .3 && !this.orders.some(function (o) { return o.rush; });
+      // おいそぎ は、二次色(3〜5)の ちゅうもん にだけ付く。同時に 1 つまで(ゲームと同じ)
+      var c = pool[Math.floor(Math.random() * pool.length)], rush = c < 6 && this.done >= 4 && !this.orders.some(function (o) { return o.rush; });
       this.addOrder(c, rush);
       if (c > 5 && !this.saidThird) { this.saidThird = true; this.say(T.third); } else if (rush) this.say(T.rush);
     }
