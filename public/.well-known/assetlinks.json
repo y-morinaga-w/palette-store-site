@@ -5,21 +5,12 @@
     ],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.ymorinaga.palettestore",
-      "sha256_cert_fingerprints": [
-        "D1:13:15:0D:F0:49:C2:7E:DA:03:E6:7B:2E:59:75:18:50:50:5E:17:38:5C:8A:EC:95:D3:70:89:39:D5:29:AC"
-      ]
-    }
-  },
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
       "package_name": "com.croisstudio.palettestore",
       "sha256_cert_fingerprints": [
-        "D1:13:15:0D:F0:49:C2:7E:DA:03:E6:7B:2E:59:75:18:50:50:5E:17:38:5C:8A:EC:95:D3:70:89:39:D5:29:AC"
+        "D1:13:15:0D:F0:49:C2:7E:DA:03:E6:7B:2E:59:75:18:50:50:5E:17:38:5C:8A:EC:95:D3:70:89:39:D5:29:AC",
+        "F0:C6:49:AF:E2:F4:E3:B0:38:21:54:E1:E3:93:2E:CF:9B:7B:9D:1F:04:80:EC:2F:8B:3C:E5:E8:95:63:9D:76",
+        "9C:7E:BA:24:F3:C7:8E:FA:FB:B1:D8:96:84:22:56:1A:16:17:91:E0:D5:9A:10:B4:2A:0A:D1:9D:61:FB:58:9E",
+        "82:32:20:C8:7B:6F:66:52:09:6E:48:A0:2C:93:3A:39:EA:ED:8A:81:76:BE:A6:EA:C1:8D:F9:BC:2B:ED:64:CE"
       ]
     }
   }
